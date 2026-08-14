@@ -1,0 +1,11 @@
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+mediapipe==0.10.21
+tensorflow==2.16.1
+matplotlib==3.11.1
+scipy==1.13.1
+scikit-learn==1.5.2
+streamlit==1.60.0
+streamlit-webrtc==0.48.2
+tornado==6.5.8
+av==17.1.0
