@@ -12,6 +12,13 @@ The project captures a sequence of human pose, face, and hand landmarks from liv
 
 ---
 
+# 🚀 Live Demo
+
+**Try the deployed application:**
+https://real-time-hand-gesture-recognition.streamlit.app/
+
+---
+
 # 📌 Project Overview
 
 Human gesture recognition is a computer-vision problem where visual movement is converted into meaningful classes.
