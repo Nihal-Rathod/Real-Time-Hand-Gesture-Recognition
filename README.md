@@ -1,4 +1,4 @@
-# 🤟 Real-Time Human Activity Recognition
+# 🤟 Real-Time Hand Gesture Recognition
 
 A real-time Machine Learning application that recognizes predefined hand gestures from a webcam using **MediaPipe Holistic landmark extraction** and an **LSTM neural network**.
 
